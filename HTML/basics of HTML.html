@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="prince kumar">
+
+    <title>practice html file</title>
+    <meta name="description" content="ye meri pehli html file hai ye webpage me nahi aayegi">
+    <link rel="icon" href="IMG_20240312_025236.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    
+<!-- ye comment hai isme likha bas mujhe dikhega or kahi nahi-->
+<!-- we can make custom attributes as long as they start with data- -->
+
+    
+<header>
+<h1> ye H1 heading hai</h1>
+</header>
+
+<!-- space dene ke liye &nbsp; -->
+<main>
+<p> ye 1 paragraph &nbsp; &nbsp; &nbsp; tag hai </p>
+<p> next line me aayega cuz it is a block level element</p>
+
+
+but bina para tag lagaaye 
+bhale hi mai next line me likhu same line me hi aayega
+
+<p>lekin</p>
+
+agar mai break tag ka use karu <br> to ab ye next line me jaayega similar to endl in c++ <br><br>
+
+
+
+
+
+
+
+<!-- styling in html-->
+ <br>
+ <h1 style="color: red;"> HEaDING HAI </h1>
+
+
+  
+  <!--some special characters-->
+  &lt; <!--left arrow-->
+  &gt; <!--right arrow-->
+  &copy;
+  &reg;
+  &amp; <!--for &-->
+
+
+  <!--iske andar koi bhi code daal sakte hai-->
+  <code>
+    #include <stdio.h>
+        int main(){
+        
+        int a,b;
+        printf("enter the number till you want the AP: ");
+        scanf("%d",&a);
+        printf("enter the common difference : ");
+        scanf("%d",&b);
+        printf("Your AP is : ");
+        while(a>0){
+            printf("%d", a);
+            a=a-b;
+            printf(",");
+        }
+        
+        return 0;
+        }
+  </code>
+
+
+  <!-- iske andar jitna bhi space apan ne occupy kar rakha hai actual me sab show karega-->
+  <pre>
+    |
+    |
+    |
+    |
+  </pre>
+
+  <div>
+    |
+    |        <!-- without pre ye |||| aisa dikhega website parr-->
+    |
+    |
+  </div>
+
+
+</body>
+</html>
